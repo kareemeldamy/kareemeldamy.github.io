@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kareem Eldamy — Links</title>
+  <meta name="description" content="Kareem Eldamy — Comedy Content Creator. All my links in one place." />
+  <meta property="og:title" content="Kareem Eldamy — Links" />
+  <meta property="og:description" content="Comedy Content Creator — press any link below" />
+  <meta property="og:image" content="avatar.jpg" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg1:#071020;
+      --bg2:#081226;
+      --card:#071627;
+      --muted:#9aa4b2;
+      --accent:#d4af37; /* gold-ish */
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Inter', 'Cairo', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: linear-gradient(180deg,var(--bg1),var(--bg2)); color:#e6eef8}
+    .container{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px}
+    .card{width:100%;max-width:420px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.015));border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .top{display:flex;gap:14px;align-items:center}
+    .avatar{width:88px;height:88px;border-radius:50%;flex-shrink:0;object-fit:cover;border:3px solid rgba(255,255,255,0.06)}
+    .meta{flex:1}
+    h1{margin:0;font-size:20px}
+    p.bio{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    .links{margin-top:18px;display:grid;gap:12px}
+    .link{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;text-decoration:none;font-weight:600;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.02);transition:transform .15s ease,box-shadow .15s ease;color:inherit}
+    .link:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(12,20,32,0.6)}
+    .icon{width:44px;height:44px;flex-shrink:0;display:grid;place-items:center;border-radius:10px;background:rgba(255,255,255,0.03)}
+    .label{flex:1;text-align:left}
+    .sub{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:4px}
+
+    .footer{margin-top:18px;text-align:center;color:var(--muted);font-size:12px}
+
+    @media (max-width:420px){.card{padding:20px}.avatar{width:72px;height:72px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" id="card">
+      <div class="top">
+        <img class="avatar" id="avatar" src="avatar.jpg" alt="Kareem Eldamy">
+        <div class="meta">
+          <h1 id="displayName">Kareem Eldamy</h1>
+          <p class="bio" id="bio">Comedy Content Creator</p>
+        </div>
+      </div>
+
+      <div class="links" id="links">
+        <!-- Links injected by JS -->
+      </div>
+
+      <div class="footer">
+        جميع الحقوق محفوظة لـ Jamaika © 2025
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const config = {
+      name: 'Kareem Eldamy',
+      bio: 'Comedy Content Creator',
+      avatar: 'avatar.jpg',
+      links: [
+        {title:'WhatsApp', subtitle:'Join my channel', url:'https://whatsapp.com/channel/0029Vb6iPqv3WHTXH3qDuK3T', icon:'whatsapp'},
+        {title:'Instagram', subtitle:'Follow me', url:'https://www.instagram.com/kareem_eldamy?igsh=MXVnODZudTRpdG0zNA==', icon:'instagram'},
+        {title:'Telegram', subtitle:'Join my Telegram', url:'https://t.me/+8EPptGHJQp5hZDg0', icon:'telegram'},
+        {title:'Facebook', subtitle:'Follow on Facebook', url:'https://www.facebook.com/share/17Bs2n86xN/', icon:'facebook'},
+        {title:'TikTok', subtitle:'Watch my videos', url:'https://www.tiktok.com/@kareemeldamy22?_t=ZS-90yEglOxrf8&_r=1', icon:'tiktok'}
+      ]
+    }
+
+    const svgs = {
+      whatsapp:`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M20.53 3.47a11.92 11.92 0 00-16.86 0 11.92 11.92 0 000 16.86L3 21l.71-3.87A11.92 11.92 0 0020.53 3.47zM12 20a8 8 0 110-16 8 8 0 010 16z"/></svg>`,
+      instagram:`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 6a5 5 0 100 10 5 5 0 000-10zm6-3a1 1 0 110 2 1 1 0 010-2z"/></svg>`,
+      telegram:`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M21 3L3 10.5l4.5 1.5L10 21l2-5 7-12z"/></svg>`,
+      facebook:`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M22 12a10 10 0 10-11.5 9.9v-7h-2.2v-2.9h2.2V9.3c0-2.2 1.3-3.4 3.3-3.4.95 0 1.95.17 1.95.17v2.15h-1.1c-1.1 0-1.45.68-1.45 1.37v1.65h2.5l-.4 2.9h-2.1v7A10 10 0 0022 12z"/></svg>`,
+      tiktok:`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M12 2v8.5a3.5 3.5 0 11-3.5 3.5H7A5 5 0 0012 21v-3.5a3.5 3.5 0 01-3.5-3.5 3.5 3.5 0 013.5-3.5V2h3z"/></svg>`
+    }
+
+    function build(){
+      document.getElementById('displayName').textContent = config.name
+      document.getElementById('bio').textContent = config.bio
+      document.getElementById('avatar').src = config.avatar
+
+      const container = document.getElementById('links')
+      container.innerHTML = ''
+      config.links.forEach(item=>{
+        const a = document.createElement('a')
+        a.className = 'link'
+        a.href = item.url
+        a.target = '_blank'
+        a.rel = 'noopener noreferrer'
+
+        const icon = document.createElement('div')
+        icon.className = 'icon'
+        icon.innerHTML = svgs[item.icon] || ''
+
+        const lbl = document.createElement('div')
+        lbl.className = 'label'
+        lbl.innerHTML = `<span>${item.title}</span><span class='sub'>${item.subtitle || ''}</span>`
+
+        a.appendChild(icon)
+        a.appendChild(lbl)
+
+        a.addEventListener('click', ()=>{
+          try{ const key = 'clicks_'+item.title.replace(/\s+/g,'_')
+            localStorage.setItem(key, (parseInt(localStorage.getItem(key)||'0')+1).toString())
+          }catch(e){}
+        })
+
+        container.appendChild(a)
+      })
+    }
+
+    build()
+  </script>
+</body>
+</html>
